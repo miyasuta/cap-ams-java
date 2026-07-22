@@ -1,9 +1,10 @@
 {
-  "name" : "cap-ams-java-cds",
-  "version" : "1.0.0",
-  "devDependencies" : {
-    "@sap/cds-dk" : "^9.7.2",
-    "@sap/cds" : "^9",
-    "@sap/ams" : "^3"
-  }
+  "name": "cap-ams-java-cds",
+  "version": "1.0.0",
+  "devDependencies": {
+    "@sap/ams": "^3",
+    "@sap/cds": "^9",
+    "@sap/cds-dk": "^9.7.2"
+  },
+  "dependencies": {}
 }

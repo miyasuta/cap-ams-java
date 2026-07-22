@@ -1,7 +1,8 @@
 {
   "requires": {
     "[production]": {
-      "auth": "ias"
+      "auth": "ias",
+      "db": "hana"
     }
   }
 }
